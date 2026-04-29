@@ -35,6 +35,11 @@ To validate the system's stability, the following metrics were calculated from t
    *An overshoot under 10% ensures a balance between speed and passenger comfort.*
 3. **Settling Time ($t_s$):** The response enters and stays within the 2% error band at **~18s**, confirming that the Integral term effectively rejects the ~3355 N gravitational disturbance.
 
+### 📚 Full Technical Report
+For a deep dive into the mathematical derivations, plant modeling, and the automated PID tuning methodology used in this project, please refer to the complete report:
+
+👉 *[Download/View Technical Report (PDF)](Automatic20%Cruise20%Control20%System20%using20%PID20%with20%3D20%Visualization20%report.pdf)*
+
 ### 🚀 Getting Started
 1. Clone this repository.
 2. Open `ACC_Model.slx` in **MATLAB/Simulink** (R2021b or later).
