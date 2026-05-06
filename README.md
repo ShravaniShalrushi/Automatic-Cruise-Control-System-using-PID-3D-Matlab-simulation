@@ -42,6 +42,6 @@ For a deep dive into the mathematical derivations, plant modeling, and the autom
 
 ### 🚀 Getting Started
 1. Clone this repository.
-2. Open `ACC_Model.slx` in **MATLAB/Simulink** (R2021b or later).
+2. Open `ACC.slx` in **MATLAB/Simulink** (R2021b or later).
 3. Ensure the **Control System Toolbox** and **Simulink 3D Animation** are installed.
 4. Run the simulation and interact with the dashboard blocks to observe the system's response.
