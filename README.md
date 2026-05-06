@@ -38,7 +38,7 @@ To validate the system's stability, the following metrics were calculated from t
 ### 📚 Full Technical Report
 For a deep dive into the mathematical derivations, plant modeling, and the automated PID tuning methodology used in this project, please refer to the complete report:
 
-👉 *[Download/View Technical Report (PDF)](Automatic20%Cruise20%Control20%System20%using20%PID20%with20%3D20%Visualization20%report.pdf)*
+👉 *[Download/View Technical Report (PDF)](./Automatic_Cruise_Control_Report.pdf)
 
 ### 🚀 Getting Started
 1. Clone this repository.
